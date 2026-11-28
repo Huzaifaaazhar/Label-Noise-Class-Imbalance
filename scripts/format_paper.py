@@ -31,7 +31,7 @@ FONT = "Times New Roman"
 TEXT_W = 11906 - 2 * 1440                                  # A4 width minus 1 in margins, in twips
 RUNNING_TITLE = "Label Noise and Class Imbalance on Tabular Machine Learning"
 UNIVERSITY = "National University of Computer and Emerging Sciences"      # from the logo and the manuscript
-CAMPUS = "FAST-NUCES, Karachi Campus, Pakistan"                           # from the manuscript affiliation
+CAMPUS = "FAST-NUCES, City Campus, Pakistan"                              # campus as set by the authors
 NUMERIC = re.compile(r"^[\d\s.,%±+\-−–\[\]()/<>=]+$")
 
 
