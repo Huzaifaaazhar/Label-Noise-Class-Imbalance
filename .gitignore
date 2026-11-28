@@ -1,5 +1,9 @@
 # Virtual environment (rebuild from requirements.txt)
 .venv/
+env/
+context/
+media/
+submission/
 
 # Local secrets
 .env
