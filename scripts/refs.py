@@ -3,9 +3,10 @@ registry = DOI metadata matched on Crossref/DataCite; arxiv = record read on arX
 no DOI to check automatically (verify by hand before submission)."""
 
 import re
+import unicodedata
 
 REFS = {
-    "tanvir2023": ("Abdullah-All-Tanvir, Ali, K. I., Muzahidul Islam, A. K. M., Islam, S., & Shatabda, S. (2023). A gradient boosting classifier for purchase intention prediction of online shoppers. Heliyon, 9(4), e15163. https://doi.org/10.1016/j.heliyon.2023.e15163", "registry"),
+    "tanvir2023": ("Abdullah-All-Tanvir, Ali Khandokar, I., Muzahidul Islam, A. K. M., Islam, S., & Shatabda, S. (2023). A gradient boosting classifier for purchase intention prediction of online shoppers. Heliyon, 9(4), e15163. https://doi.org/10.1016/j.heliyon.2023.e15163", "registry"),
     "baati2020": ("Baati, K., & Mohsil, M. (2020). Real-time prediction of online shoppers' purchasing intention using random forest. In Artificial Intelligence Applications and Innovations, IFIP Advances in Information and Communication Technology (pp. 43–51). Springer. https://doi.org/10.1007/978-3-030-49161-1_4", "registry"),
     "breiman2001": ("Breiman, L. (2001). Random forests. Machine Learning, 45(1), 5–32. https://doi.org/10.1023/A:1010933404324", "registry"),
     "brishti2025": ("Brishti, F., Zhang, F., Mohammed, S., Bai, L., Wu, F., & Chen, B. (2025). Imbalanced classification with label noise: A systematic review and comparative analysis. ICT Express, 11(6), 1127–1145. https://doi.org/10.1016/j.icte.2025.09.011", "registry"),
@@ -13,7 +14,7 @@ REFS = {
     "carriero2025": ("Carriero, A., Luijken, K., de Hond, A., Moons, K. G. M., van Calster, B., & van Smeden, M. (2025). The harms of class imbalance corrections for machine learning based prediction models: A simulation study. Statistics in Medicine, 44(3–4), e10320. https://doi.org/10.1002/sim.10320", "registry"),
     "chawla2002": ("Chawla, N. V., Bowyer, K. W., Hall, L. O., & Kegelmeyer, W. P. (2002). SMOTE: Synthetic minority over-sampling technique. Journal of Artificial Intelligence Research, 16, 321–357. https://doi.org/10.1613/jair.953", "registry"),
     "chen2021": ("Chen, B., Xia, S., Chen, Z., Wang, B., & Wang, G. (2021). RSMOTE: A self-adaptive robust SMOTE for imbalanced problems with label noise. Information Sciences, 553, 397–428. https://doi.org/10.1016/j.ins.2020.10.013", "registry"),
-    "chibane2025": ("Chibane, I., George, T., Nodet, P., & Lemaire, V. (2025). Calibration improves detection of mislabeled examples (arXiv:2511.02738). arXiv. https://arxiv.org/abs/2511.02738", "arxiv"),
+    "chibane2025": ("Chibane, I., George, T., Nodet, P., & Lemaire, V. (2026). Calibration improves detection of mislabeled examples. In Big Data Analytics and Knowledge Discovery, Lecture Notes in Computer Science (pp. 50–67). Springer. https://doi.org/10.1007/978-3-032-34896-8_5", "registry"),
     "davis2006": ("Davis, J., & Goadrich, M. (2006). The relationship between precision-recall and ROC curves. In Proceedings of the 23rd International Conference on Machine Learning (pp. 233–240). https://doi.org/10.1145/1143844.1143874", "registry"),
     "demsar2006": ("Demšar, J. (2006). Statistical comparisons of classifiers over multiple data sets. Journal of Machine Learning Research, 7, 1–30.", "proceedings"),
     "dietterich2000": ("Dietterich, T. G. (2000). An experimental comparison of three methods for constructing ensembles of decision trees: Bagging, boosting, and randomization. Machine Learning, 40(2), 139–157. https://doi.org/10.1023/A:1007607513941", "registry"),
@@ -30,8 +31,8 @@ REFS = {
     "ke2017": ("Ke, G., Meng, Q., Finley, T., Wang, T., Chen, W., Ma, W., Ye, Q., & Liu, T.-Y. (2017). LightGBM: A highly efficient gradient boosting decision tree. In Advances in Neural Information Processing Systems 30.", "proceedings"),
     "kennedy2021": ("Kennedy, R. K. L., Johnson, J. M., & Khoshgoftaar, T. M. (2021). The effects of class label noise on highly-imbalanced big data. In 2021 IEEE 33rd International Conference on Tools with Artificial Intelligence (pp. 1427–1433). https://doi.org/10.1109/ICTAI52525.2021.00227", "registry"),
     "kim2025": ("Kim, J., Huang, C., & Liu, X. (2025). An empirical study on impact of label noise on synthetic tabular data generation. Machine Learning, 114(4), 90. https://doi.org/10.1007/s10994-024-06629-5", "registry"),
-    "li2023": ("Li, Y., De-Arteaga, M., & Saar-Tsechansky, M. (2023). Mitigating label bias via decoupled confident learning (arXiv:2307.08945). arXiv. https://arxiv.org/abs/2307.08945", "arxiv"),
-    "liu2024": ("Liu, H., Sheng, M., Sun, Z., Yao, Y., Hua, X.-S., & Shen, H. T. (2024). Learning with imbalanced noisy data by preventing bias in sample selection (arXiv:2402.11242). arXiv. https://arxiv.org/abs/2402.11242", "arxiv"),
+    "li2023": ("Li, Y., De-Arteaga, M., & Saar-Tsechansky, M. (2023). Mitigating label bias via decoupled confident learning. AI & HCI Workshop at the 40th International Conference on Machine Learning. https://arxiv.org/abs/2307.08945", "arxiv"),
+    "liu2024": ("Liu, H., Sheng, M., Sun, Z., Yao, Y., Hua, X.-S., & Shen, H.-T. (2024). Learning with imbalanced noisy data by preventing bias in sample selection. IEEE Transactions on Multimedia, 26, 7426–7437. https://doi.org/10.1109/TMM.2024.3368910", "registry"),
     "long2010": ("Long, P. M., & Servedio, R. A. (2010). Random classification noise defeats all convex potential boosters. Machine Learning, 78(3), 287–304. https://doi.org/10.1007/s10994-009-5165-z", "registry"),
     "lu2023": ("Lu, Y., Zhang, Y., Han, B., Cheung, Y.-M., & Wang, H. (2023). Label-noise learning with intrinsically long-tailed data. In Proceedings of the IEEE/CVF International Conference on Computer Vision (pp. 1369–1378). https://doi.org/10.1109/ICCV51070.2023.00132", "registry"),
     "menon2015": ("Menon, A. K., van Rooyen, B., Ong, C. S., & Williamson, R. C. (2015). Learning from corrupted binary labels via class-probability estimation. In Proceedings of the 32nd International Conference on Machine Learning (PMLR 37, pp. 125–134).", "proceedings"),
@@ -39,7 +40,7 @@ REFS = {
     "mokryn2019": ("Mokryn, O., Bogina, V., & Kuflik, T. (2019). Will this session end with a purchase? Inferring current purchase intent of anonymous visitors. Electronic Commerce Research and Applications, 34, 100836. https://doi.org/10.1016/j.elerap.2019.100836", "registry"),
     "moro2011": ("Moro, S., Laureano, R., & Cortez, P. (2011). Using data mining for bank direct marketing: An application of the CRISP-DM methodology. In Proceedings of the European Simulation and Modelling Conference (pp. 117–121). EUROSIS. http://hdl.handle.net/1822/14838", "proceedings"),
     "moro2014": ("Moro, S., Cortez, P., & Rita, P. (2014). A data-driven approach to predict the success of bank telemarketing. Decision Support Systems, 62, 22–31. https://doi.org/10.1016/j.dss.2014.03.001", "registry"),
-    "bankdata": ("Moro, S., & Rita, P. (2014). Bank marketing [Data set]. UCI Machine Learning Repository. https://doi.org/10.24432/C5K306", "registry"),
+    "bankdata": ("Moro, S., Rita, P., & Cortez, P. (2014). Bank marketing [Data set]. UCI Machine Learning Repository. https://doi.org/10.24432/C5K306", "registry"),
     "nadeau2003": ("Nadeau, C., & Bengio, Y. (2003). Inference for the generalization error. Machine Learning, 52(3), 239–281. https://doi.org/10.1023/A:1024068626366", "registry"),
     "natarajan2013": ("Natarajan, N., Dhillon, I. S., Ravikumar, P. K., & Tewari, A. (2013). Learning with noisy labels. In Advances in Neural Information Processing Systems 26.", "proceedings"),
     "nazaretyan2025": ("Nazaretyan, L., Leser, U., & Kircher, M. (2025). Benchmarking machine learning methods for the identification of mislabeled data. Artificial Intelligence Review, 58(10), 310. https://doi.org/10.1007/s10462-025-11293-9", "registry"),
@@ -64,14 +65,15 @@ def reference_list(text):
     """APA reference list (alphabetical) of every work whose author-year citation appears in `text`."""
     forms = lambda c: (c, re.sub(r", (\d{4})$", r" (\g<1>)", c))       # (A, 2019) or A (2019)
     missing = [k for k in REFS if not any(f in text for f in forms(CITE[k]))]
-    return sorted((REFS[k][0] for k in REFS if k not in missing), key=str.lower), missing
+    plain = lambda e: unicodedata.normalize("NFKD", e).encode("ascii", "ignore").decode().lower()   # Sáez files as Saez
+    return sorted((REFS[k][0] for k in REFS if k not in missing), key=plain), missing
 
 
 # The in-text form used in the prose; reference_list() looks for exactly these strings.
 CITE = {
     "tanvir2023": "Abdullah-All-Tanvir et al., 2023", "baati2020": "Baati & Mohsil, 2020", "breiman2001": "Breiman, 2001",
     "brishti2025": "Brishti et al., 2025", "brodley1999": "Brodley & Friedl, 1999", "carriero2025": "Carriero et al., 2025",
-    "chawla2002": "Chawla et al., 2002", "chen2021": "Chen et al., 2021", "chibane2025": "Chibane et al., 2025",
+    "chawla2002": "Chawla et al., 2002", "chen2021": "Chen et al., 2021", "chibane2025": "Chibane et al., 2026",
     "davis2006": "Davis & Goadrich, 2006", "demsar2006": "Demšar, 2006", "dietterich2000": "Dietterich, 2000",
     "eisenburger2024": "Eisenbürger et al., 2024", "elkan2001": "Elkan, 2001", "elor2022": "Elor & Averbuch-Elor, 2022",
     "esmeli2021": "Esmeli et al., 2021", "frenay2014": "Frénay & Verleysen, 2014", "george2024": "George et al., 2024",
@@ -80,7 +82,7 @@ CITE = {
     "kim2025": "Kim et al., 2025", "li2023": "Li et al., 2023", "liu2024": "Liu et al., 2024",
     "long2010": "Long & Servedio, 2010", "lu2023": "Lu et al., 2023", "menon2015": "Menon et al., 2015",
     "menon2021": "Menon et al., 2021", "mokryn2019": "Mokryn et al., 2019", "moro2011": "Moro et al., 2011",
-    "moro2014": "Moro et al., 2014", "bankdata": "Moro & Rita, 2014", "nadeau2003": "Nadeau & Bengio, 2003",
+    "moro2014": "Moro, Cortez, & Rita, 2014", "bankdata": "Moro, Rita, & Cortez, 2014", "nadeau2003": "Nadeau & Bengio, 2003",
     "natarajan2013": "Natarajan et al., 2013", "nazaretyan2025": "Nazaretyan et al., 2025",
     "niculescu2005": "Niculescu-Mizil & Caruana, 2005", "northcutt2021": "Northcutt et al., 2021",
     "patrini2017": "Patrini et al., 2017", "pedregosa2011": "Pedregosa et al., 2011", "pickler2025": "Pickler et al., 2025",

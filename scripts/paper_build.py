@@ -34,7 +34,7 @@ P.p("Online retailers and banks train classifiers on logged outcomes to rank ses
 P.p("Label noise and class imbalance compound each other. With rare positives, flipping both classes at the same rate "
     "makes most observed positives false. Procedures that discard suspicious labels also depend on model probabilities, "
     "which are lower for the rare class, so a cleaning step can remove the examples it should protect (Huang et al., 2022; "
-    "Chibane et al., 2025). This paper addresses five research questions:")
+    "Chibane et al., 2026). This paper addresses five research questions:")
 P.items([("RQ1.", "How does increasing training-label noise affect prediction of the positive class?"),
          ("RQ2.", "Do symmetric and one-sided class-dependent noise differ in their effect?"),
          ("RQ3.", "Does a rarer positive class make classifiers less robust to label noise?"),
@@ -64,17 +64,19 @@ P.p("Filtering training rows that held-out classifiers misclassify improved accu
     "cost of discarding some correct data (Brodley & Friedl, 1999). Confident learning estimates the joint distribution of "
     "observed and true labels from out-of-sample probabilities with a separate threshold for each class (Northcutt et al., "
     "2021). In a benchmark of 20 detectors on tabular data, the best filters found about 80% of noisy instances with a "
-    "precision of 0.58 to 0.65 around 20 to 30% noise (Nazaretyan et al., 2025). Detector quality depends on how "
-    "probabilities are gathered and scored (George et al., 2024; Pickler et al., 2025) and improves when the base model is "
-    "calibrated (Chibane et al., 2025). Recent tabular work adapts detection to gradient-boosted trees (Eisenbürger et al., "
+    "precision of 0.58 to 0.65 around 20 to 30% noise (Nazaretyan et al., 2025). Detection methods can be broken down into "
+    "how a trained model is probed and how the resulting scores are measured and combined (George et al., 2024; Pickler et "
+    "al., 2025), and calibrating that model improves detection (Chibane et al., 2026). Recent tabular work adapts detection to gradient-boosted trees (Eisenbürger et al., "
     "2024), sanitises flipped labels with self-supervised neighbourhoods (Jang et al., 2026), and shows that label noise "
     "degrades synthetic tabular data (Kim et al., 2025).")
 P.h("2.3 Class imbalance and evaluation", 2)
-P.p("Imbalance remedies act on the data, the cost function or the algorithm (He & Garcia, 2009), with synthetic "
-    "oversampling the best-known data method (Chawla et al., 2002). Reweighting classes is closely tied to moving the "
+P.p("Standard reviews of imbalanced learning cover sampling, cost-sensitive learning and assessment measures (He & "
+    "Garcia, 2009), and synthetic oversampling is a widely used data-level method (Chawla et al., 2002). Reweighting classes is closely tied to moving the "
     "decision threshold (Elkan, 2001), and logit adjustment corrects a model's scores by class priors (Menon et al., "
-    "2021). Balancing did not improve strong classifiers on tabular data (Elor & Averbuch-Elor, 2022) and produced "
-    "miscalibrated risk estimates without better discrimination (van den Goorbergh et al., 2022; Carriero et al., 2025). "
+    "2021). Balancing did not improve strong classifiers on tabular data (Elor & Averbuch-Elor, 2022). In simulation studies, "
+    "imbalance corrections produced miscalibrated risk estimates, without better discrimination for logistic regression "
+    "(van den Goorbergh et al., 2022) and with effects on discrimination that depended on the algorithm for machine-learning "
+    "models (Carriero et al., 2025). "
     "Precision-recall analysis is more informative than ROC analysis for rare positives (Saito & Rehmsmeier, 2015; Davis "
     "& Goadrich, 2006). Probability quality differs between learners (Niculescu-Mizil & Caruana, 2005), which matters for "
     "any rule that thresholds probabilities.")
@@ -95,8 +97,9 @@ P.p("Sakar et al. (2019) introduced the Online Shoppers data (Sakar & Kastro, 20
     "studies on these data used random forests with oversampling (Baati & Mohsil, 2020) and gradient boosting with feature "
     "selection and oversampling, reporting an area under the precision-recall curve of 0.754 (Abdullah-All-Tanvir et al., "
     "2023). Related work predicts purchases of anonymous or unfinished sessions on other data (Mokryn et al., 2019; Esmeli "
-    "et al., 2021). The Bank Marketing data (Moro & Rita, 2014) come from Portuguese telephone campaigns (Moro et al., "
-    "2011), and a later, richer version of the task was modelled with four data-mining methods (Moro et al., 2014).")
+    "et al., 2021). The Bank Marketing data (Moro, Rita, & Cortez, 2014) come from Portuguese telephone campaigns (Moro "
+    "et al., 2011), and a later, richer version of the task was modelled with four data-mining methods (Moro, Cortez, & "
+    "Rita, 2014).")
 
 P.h("3. Research Gap")
 P.p("The combination of label noise and imbalance is an established topic. Table 1 places this study against the closest "
@@ -221,10 +224,12 @@ R.discussion(P)
 R.conclusion(P)
 
 P.h("Data and Code Availability")
-P.p("Both datasets are public (https://doi.org/10.24432/C5F88Q and https://doi.org/10.24432/C5K306). The accompanying "
-    "notebook downloads them, verifies their SHA-256 checksums and reproduces every table and figure. Split indices, "
-    "corruption masks, test probabilities, configuration and run logs are stored with the code. The study uses public, "
-    "anonymised data and involves no new data collection.")
+P.p("Both datasets are public (https://doi.org/10.24432/C5F88Q and https://doi.org/10.24432/C5K306). Code, split "
+    "indices, corruption masks, per-model results, run records, result tables and figures are available at "
+    "https://github.com/Huzaifaaazhar/Label-Noise-Class-Imbalance. The notebook in that repository verifies the dataset "
+    "checksums and regenerates the result tables and figures. Predicted test-set probabilities are not stored in the "
+    "repository; running the notebook recreates them. The data are public and contain no direct identifiers, and no new "
+    "data were collected.", justify=False)
 
 P.h("References")
 text = "\n".join(p.text for p in P.d.paragraphs) + "\n".join(c.text for t in P.d.tables for row in t.rows for c in row.cells)

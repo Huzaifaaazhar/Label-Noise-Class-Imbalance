@@ -154,12 +154,13 @@ def discussion(P):
         "appeared under it.")
     P.p("A fixed confidence threshold treats unequal classes equally. Because probabilities for the rare class are low, the "
         "0.80 rule mostly deleted correct positives, the failure described for deep networks by Huang et al. (2022) and linked "
-        "to minority under-confidence by Chibane et al. (2025). Restating the probabilities under equal priors removes most of "
+        "to minority under-confidence by Chibane et al. (2026). Restating the probabilities under equal priors removes most of "
         "that loss and brings hidden positives within reach. It also moves the cut-off for observed positives so low that "
         "false positives are rarely found, which is why the prior-adjusted filter led only under one-sided noise. Confident "
         "learning finds both kinds of error but still removed as many correct positives as the 0.80 rule.")
     P.p("Class weighting changed where the decision falls, not how well cases are ranked, as expected from cost-sensitive "
-        "theory (Elkan, 2001) and reported for risk models (van den Goorbergh et al., 2022). A similar reading applies to much "
+        "theory (Elkan, 2001) and consistent with findings for resampling corrections of logistic risk models (van den "
+        "Goorbergh et al., 2022). A similar reading applies to much "
         "of the F1 gain of the other strategies at 0.50.")
     P.h("7.2 Practical implications", 2)
     P.bullets([
