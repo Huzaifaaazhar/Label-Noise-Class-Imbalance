@@ -1,0 +1,7 @@
+dataset,classifier,"Spearman(AP retention, overall label error)","Spearman(AP retention, positive contamination)"
+GA_GMS,HGB,-0.619,-0.619
+GA_GMS,LR,-1.0,-1.0
+GA_GMS,RF,-0.976,-0.976
+UCI,HGB,-0.952,-0.905
+UCI,LR,-0.833,-0.762
+UCI,RF,-0.952,-0.905

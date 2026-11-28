@@ -1,0 +1,31 @@
+Dataset,Classifier,Strategy,average_precision,f1,recall,precision,used_n
+D1: UCI Online Shoppers,Logistic Regression,Standard,0.69,0.664,0.728,0.613,8631.0
+D1: UCI Online Shoppers,Logistic Regression,Class weighting,0.674,0.665,0.736,0.607,8631.0
+D1: UCI Online Shoppers,Logistic Regression,Cleanlab filtering,0.687,0.666,0.746,0.602,8113.0
+D1: UCI Online Shoppers,Logistic Regression,Cleanlab relabeling,0.687,0.668,0.745,0.607,8631.0
+D1: UCI Online Shoppers,Logistic Regression,Clean-then-Rebalance (proposed),0.684,0.668,0.755,0.601,8113.0
+D1: UCI Online Shoppers,Random Forest,Standard,0.74,0.674,0.701,0.654,8631.0
+D1: UCI Online Shoppers,Random Forest,Class weighting,0.733,0.673,0.701,0.655,8631.0
+D1: UCI Online Shoppers,Random Forest,Cleanlab filtering,0.722,0.674,0.721,0.635,8201.2
+D1: UCI Online Shoppers,Random Forest,Cleanlab relabeling,0.713,0.676,0.7,0.655,8631.0
+D1: UCI Online Shoppers,Random Forest,Clean-then-Rebalance (proposed),0.719,0.675,0.701,0.652,8201.2
+D1: UCI Online Shoppers,HistGradientBoosting,Standard,0.735,0.669,0.687,0.653,8631.0
+D1: UCI Online Shoppers,HistGradientBoosting,Class weighting,0.734,0.675,0.701,0.652,8631.0
+D1: UCI Online Shoppers,HistGradientBoosting,Cleanlab filtering,0.731,0.69,0.707,0.674,8110.4
+D1: UCI Online Shoppers,HistGradientBoosting,Cleanlab relabeling,0.731,0.69,0.741,0.648,8631.0
+D1: UCI Online Shoppers,HistGradientBoosting,Clean-then-Rebalance (proposed),0.726,0.687,0.708,0.669,8110.4
+D2: Google Merchandise Store,Logistic Regression,Standard,0.746,0.772,0.872,0.693,281098.4
+D2: Google Merchandise Store,Logistic Regression,Class weighting,0.729,0.755,0.894,0.654,281098.4
+D2: Google Merchandise Store,Logistic Regression,Cleanlab filtering,0.741,0.773,0.896,0.68,280344.2
+D2: Google Merchandise Store,Logistic Regression,Cleanlab relabeling,0.74,0.773,0.901,0.677,281098.4
+D2: Google Merchandise Store,Logistic Regression,Clean-then-Rebalance (proposed),0.716,0.76,0.917,0.649,280344.2
+D2: Google Merchandise Store,Random Forest,Standard,0.854,0.804,0.913,0.719,281098.4
+D2: Google Merchandise Store,Random Forest,Class weighting,0.85,0.805,0.906,0.724,281098.4
+D2: Google Merchandise Store,Random Forest,Cleanlab filtering,0.847,0.804,0.91,0.721,280645.2
+D2: Google Merchandise Store,Random Forest,Cleanlab relabeling,0.846,0.803,0.922,0.712,281098.4
+D2: Google Merchandise Store,Random Forest,Clean-then-Rebalance (proposed),0.846,0.803,0.912,0.717,280645.2
+D2: Google Merchandise Store,HistGradientBoosting,Standard,0.822,0.79,0.894,0.709,281098.4
+D2: Google Merchandise Store,HistGradientBoosting,Class weighting,0.854,0.802,0.899,0.723,281098.4
+D2: Google Merchandise Store,HistGradientBoosting,Cleanlab filtering,0.842,0.798,0.907,0.714,280361.2
+D2: Google Merchandise Store,HistGradientBoosting,Cleanlab relabeling,0.761,0.783,0.897,0.695,281098.4
+D2: Google Merchandise Store,HistGradientBoosting,Clean-then-Rebalance (proposed),0.847,0.806,0.895,0.733,280361.2

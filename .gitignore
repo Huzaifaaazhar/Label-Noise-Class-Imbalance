@@ -1,0 +1,11 @@
+# Virtual environment (rebuild from requirements.txt)
+.venv/
+
+# Local secrets
+.env
+
+# Dataset: 82 MB, includes Google Analytics data under Kaggle competition rules
+data/online_shoppers_intention.csv
+
+# Feature arrays the notebook rebuilds from the dataset
+results/cache/

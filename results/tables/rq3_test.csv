@@ -1,0 +1,5 @@
+,dataset,metric,lowest prevalence,highest prevalence,mean (lowest - highest),conditions where lowest is worse,conditions,Wilcoxon p
+0,GA_GMS,AP retention,natural,20%,-0.0324,12,24,0.1515
+1,GA_GMS,AP drop,natural,20%,0.0233,12,24,0.2076
+2,UCI,AP retention,10%,20%,-0.015,19,24,0.0194
+3,UCI,AP drop,10%,20%,0.0103,19,24,0.0179

@@ -1,0 +1,10 @@
+Table I,D1: UCI Online Shoppers,D2: Google Merchandise Store
+Sessions,"12,330","401,589"
+Purchases (positive class),"1,908","6,305"
+Non-purchases,"10,422","395,284"
+Purchase prevalence,15.47%,1.57%
+Imbalance ratio (neg:pos),5.5 : 1,62.7 : 1
+Numeric / categorical features,10 / 7,10 / 7
+Period,"one year (Sakar et al., 2019)",2018-05-01 to 2018-10-15
+Grouping unit for splits,session (one session per user),"visitor (296,530 visitors)"
+Origin,UCI repository (DOI 10.24432/C5F88Q),"Kaggle GA Customer Revenue Prediction (test_v2), derived features"

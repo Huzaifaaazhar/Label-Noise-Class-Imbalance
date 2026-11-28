@@ -1,0 +1,11 @@
+,,ΔAP,ΔAP,ΔAP,ΔF1,ΔF1,ΔF1
+prevalence,,10%,20%,natural,10%,20%,natural
+dataset,strategy,,,,,,
+GA_GMS,Class weighting,-0.0084,-0.0018,-0.054,-0.0128,-0.008,-0.0509
+GA_GMS,Clean-then-Rebalance (proposed),0.0134,0.0216,0.0043,0.0159,0.0171,-0.0025
+GA_GMS,Cleanlab filtering,0.0223,0.0254,0.0363,0.0206,0.0193,0.0288
+GA_GMS,Cleanlab relabeling,0.0177,0.0206,0.0362,0.0186,0.0178,0.03
+UCI,Class weighting,-0.0084,-0.0042,-0.006,-0.0021,0.0016,-0.0002
+UCI,Clean-then-Rebalance (proposed),0.0168,0.0138,0.0121,0.0164,0.018,0.016
+UCI,Cleanlab filtering,0.0219,0.0183,0.0167,0.0159,0.0159,0.0147
+UCI,Cleanlab relabeling,0.0222,0.0152,0.0144,0.0174,0.0177,0.0156

@@ -1,0 +1,4 @@
+Source,Rows in CSV,Rows used,Purchases,Purchase rate (%),Missing values,Identical feature rows,Role
+UCI (official),12330,12330,1908,15.47,0,125,D1: primary dataset
+Google Merchandise Store,803178,401589,6305,1.57,0,137522,D2: secondary dataset (grouped by visitor)
+Synthetic (copula),12330,12330,1908,15.47,0,1,EDA only (excluded: fitted on all UCI rows)

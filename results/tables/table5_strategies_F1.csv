@@ -1,0 +1,9 @@
+dataset,strategy,mean level,Standard level,mean Δ vs Standard,95% CI (over conditions),median Δ,wins,ties,losses,Wilcoxon p,p (Holm)
+UCI,Class weighting,0.6539,0.6528,0.0011,"[-0.001, +0.003]",0.0015,10,9,5,0.2643,0.2643
+UCI,Cleanlab filtering,0.6658,0.6528,0.0131,"[+0.005, +0.022]",0.0065,17,4,3,0.0004,0.0011
+UCI,Cleanlab relabeling,0.6679,0.6528,0.0151,"[+0.005, +0.025]",0.009,16,4,4,0.0002,0.001
+UCI,Clean-then-Rebalance (proposed),0.6655,0.6528,0.0128,"[+0.004, +0.021]",0.0083,17,1,6,0.0006,0.0011
+GA_GMS,Class weighting,0.7029,0.7443,-0.0414,"[-0.061, -0.022]",-0.0328,2,3,19,0.0,0.0001
+GA_GMS,Cleanlab filtering,0.7702,0.7443,0.0258,"[+0.004, +0.047]",0.0087,15,2,7,0.0179,0.0536
+GA_GMS,Cleanlab relabeling,0.7702,0.7443,0.0259,"[+0.004, +0.047]",0.0079,14,4,6,0.0269,0.0539
+GA_GMS,Clean-then-Rebalance (proposed),0.7517,0.7443,0.0074,"[-0.016, +0.031]",0.0064,13,1,10,0.4061,0.4061

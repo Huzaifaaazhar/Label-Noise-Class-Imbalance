@@ -1,0 +1,13 @@
+dataset,metric,classifier,0.05,0.1,0.2,0.3
+GA_GMS,average_precision,HGB,0.007,0.001,-0.016,-0.043
+GA_GMS,average_precision,LR,-0.025,-0.039,-0.046,-0.045
+GA_GMS,average_precision,RF,-0.008,-0.018,-0.071,-0.309
+GA_GMS,f1,HGB,0.004,0.006,-0.009,-0.022
+GA_GMS,f1,LR,-0.031,-0.04,-0.043,-0.035
+GA_GMS,f1,RF,-0.001,-0.016,-0.078,-0.264
+UCI,average_precision,HGB,-0.005,-0.011,-0.043,-0.086
+UCI,average_precision,LR,0.004,0.0,-0.011,-0.032
+UCI,average_precision,RF,-0.004,-0.005,-0.026,-0.097
+UCI,f1,HGB,0.0,0.004,-0.013,-0.059
+UCI,f1,LR,-0.002,-0.003,-0.004,-0.017
+UCI,f1,RF,-0.002,-0.003,-0.012,-0.091

@@ -1,0 +1,7 @@
+Dataset,Strategy,fixed 0.5,tuned on clean validation,tuned on noisy validation
+D1: UCI Online Shoppers,Standard,0.611,0.656,0.599
+D1: UCI Online Shoppers,Class weighting,0.635,0.657,0.598
+D1: UCI Online Shoppers,Clean-then-Rebalance (proposed),0.663,0.668,0.607
+D2: Google Merchandise Store,Standard,0.567,0.753,0.573
+D2: Google Merchandise Store,Class weighting,0.343,0.72,0.53
+D2: Google Merchandise Store,Clean-then-Rebalance (proposed),0.485,0.759,0.552

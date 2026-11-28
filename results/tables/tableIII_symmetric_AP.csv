@@ -1,0 +1,7 @@
+Dataset,Classifier,0,5,10,20,30,rel. change at 30%
+D1: UCI Online Shoppers,Logistic Regression,0.690 ± 0.015,0.690 ± 0.016,0.686 ± 0.017,0.673 ± 0.019,0.647 ± 0.016,-6.2%
+D1: UCI Online Shoppers,Random Forest,0.740 ± 0.022,0.729 ± 0.023,0.721 ± 0.027,0.690 ± 0.023,0.598 ± 0.017,-19.2%
+D1: UCI Online Shoppers,HistGradientBoosting,0.735 ± 0.023,0.717 ± 0.027,0.697 ± 0.033,0.647 ± 0.027,0.565 ± 0.016,-23.1%
+D2: Google Merchandise Store,Logistic Regression,0.746 ± 0.014,0.622 ± 0.022,0.597 ± 0.023,0.571 ± 0.034,0.559 ± 0.038,-25.1%
+D2: Google Merchandise Store,Random Forest,0.854 ± 0.015,0.834 ± 0.016,0.816 ± 0.017,0.749 ± 0.020,0.481 ± 0.025,-43.6%
+D2: Google Merchandise Store,HistGradientBoosting,0.822 ± 0.013,0.844 ± 0.009,0.839 ± 0.010,0.815 ± 0.011,0.776 ± 0.010,-5.5%

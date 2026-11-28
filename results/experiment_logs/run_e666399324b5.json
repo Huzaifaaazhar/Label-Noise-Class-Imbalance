@@ -1,0 +1,72 @@
+{
+ "run_hash": "e666399324b5",
+ "finished": "2026-11-26T15:47:18",
+ "minutes": 47.1,
+ "n_jobs": 30,
+ "units": 1080,
+ "result_rows": 5400,
+ "data_sha256": "fb94482139bff82e10f90186b296b556b9fde1fad88ae9eefedf782b0ec54b76",
+ "config": {
+  "datasets": [
+   "UCI",
+   "GA_GMS"
+  ],
+  "seeds": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "split_fractions": [
+   0.7,
+   0.15,
+   0.15
+  ],
+  "noise_types": [
+   "symmetric",
+   "class_dependent"
+  ],
+  "noise_rates": [
+   0.05,
+   0.1,
+   0.2,
+   0.3
+  ],
+  "class_dependent_negative_ratio": 0.25,
+  "prevalence_targets": [
+   "natural",
+   0.1,
+   0.2
+  ],
+  "fixed_n_margin": 0.95,
+  "classifiers": [
+   "LR",
+   "RF",
+   "HGB"
+  ],
+  "strategies": [
+   "Standard",
+   "ClassWeight",
+   "CL-Filter",
+   "CL-Relabel",
+   "CTR"
+  ],
+  "oof_folds": 5,
+  "ga_max_sessions": null
+ },
+ "code_version": "lnci-pipeline-1.0",
+ "versions": {
+  "python": "3.13.14",
+  "numpy": "2.5.5",
+  "pandas": "3.1.1",
+  "scikit-learn": "1.9.1",
+  "cleanlab": "2.9.0",
+  "scipy": "1.18.1",
+  "joblib": "1.6.0"
+ },
+ "machine": {
+  "platform": "Windows-11-10.0.26300-SP0",
+  "cpus": 32
+ }
+}

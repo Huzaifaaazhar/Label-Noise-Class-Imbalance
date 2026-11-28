@@ -1,0 +1,9 @@
+dataset,strategy,ΔAP,ΔF1,ΔRecall,ΔPrecision,ΔROC-AUC,ΔBrier (lower=better)
+UCI,Class weighting,-0.0038,0.0011,-0.0015,0.0034,-0.0022,0.0447
+UCI,Cleanlab filtering,0.0169,0.0131,0.0244,0.0024,0.0074,-0.0064
+UCI,Cleanlab relabeling,0.0166,0.0151,0.0246,0.0057,0.0081,-0.0054
+UCI,Clean-then-Rebalance (proposed),0.0139,0.0128,0.0168,0.0083,0.0072,0.0061
+GA_GMS,Class weighting,-0.0476,-0.0414,-0.0552,-0.0263,-0.0062,0.1472
+GA_GMS,Cleanlab filtering,0.0268,0.0258,0.0218,0.0276,0.0033,-0.0167
+GA_GMS,Cleanlab relabeling,0.0216,0.0259,0.0246,0.0256,0.0033,-0.0169
+GA_GMS,Clean-then-Rebalance (proposed),0.0065,0.0074,-0.017,0.0291,0.0019,0.0306

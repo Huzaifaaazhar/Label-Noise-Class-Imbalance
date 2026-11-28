@@ -1,0 +1,7 @@
+Dataset,Classifier,Standard,Class weighting,Cleanlab filtering,Cleanlab relabeling,Clean-then-Rebalance (proposed)
+D1: UCI Online Shoppers,Logistic Regression,0.09,0.09,0.46,0.47,0.47
+D1: UCI Online Shoppers,Random Forest,2.03,1.98,9.4,9.57,9.44
+D1: UCI Online Shoppers,HistGradientBoosting,0.33,0.83,1.95,1.96,2.44
+D2: Google Merchandise Store,Logistic Regression,3.54,6.01,19.73,20.08,22.66
+D2: Google Merchandise Store,Random Forest,191.38,154.58,894.69,906.5,855.74
+D2: Google Merchandise Store,HistGradientBoosting,4.63,4.93,26.53,27.25,27.27
