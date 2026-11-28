@@ -1,0 +1,7 @@
+dataset,partition,records,positive,positive share
+Online Shoppers,training,8631.0,1336.0,0.1548
+Online Shoppers,validation,1849.0,286.0,0.1547
+Online Shoppers,test,1850.0,286.0,0.1546
+Bank Marketing,training,31647.0,3702.0,0.117
+Bank Marketing,validation,6782.0,793.0,0.1169
+Bank Marketing,test,6782.0,794.0,0.1171

@@ -1,0 +1,17 @@
+dataset,mechanism,rate,observed positive share,highest p an ideal model can give,lowest p,fixed: flag label 0 if p >=,fixed: flag label 1 if p <=,fixed: missed positives reachable,fixed: false positives reachable,adjusted: flag label 0 if p >=,adjusted: flag label 1 if p <=,adjusted: missed positives reachable,adjusted: false positives reachable
+uci,symmetric,0.05,0.189,0.95,0.05,0.8,0.2,True,True,0.483,0.055,True,True
+uci,symmetric,0.1,0.224,0.9,0.1,0.8,0.2,True,True,0.536,0.067,True,False
+uci,symmetric,0.2,0.293,0.8,0.2,0.8,0.2,True,True,0.624,0.094,True,False
+uci,symmetric,0.3,0.362,0.7,0.3,0.8,0.2,False,False,0.694,0.124,True,False
+uci,one_sided,0.05,0.147,0.95,0.0,0.8,0.2,True,,0.408,0.041,True,
+uci,one_sided,0.1,0.139,0.9,0.0,0.8,0.2,True,,0.393,0.039,True,
+uci,one_sided,0.2,0.124,0.8,0.0,0.8,0.2,True,,0.361,0.034,True,
+uci,one_sided,0.3,0.108,0.7,0.0,0.8,0.2,False,,0.327,0.029,True,
+bank,symmetric,0.05,0.155,0.95,0.05,0.8,0.2,True,True,0.424,0.044,True,False
+bank,symmetric,0.1,0.194,0.9,0.1,0.8,0.2,True,True,0.49,0.057,True,False
+bank,symmetric,0.2,0.27,0.8,0.2,0.8,0.2,True,True,0.597,0.085,True,False
+bank,symmetric,0.3,0.347,0.7,0.3,0.8,0.2,False,False,0.68,0.117,True,False
+bank,one_sided,0.05,0.111,0.95,0.0,0.8,0.2,True,,0.333,0.03,True,
+bank,one_sided,0.1,0.105,0.9,0.0,0.8,0.2,True,,0.32,0.029,True,
+bank,one_sided,0.2,0.094,0.8,0.0,0.8,0.2,True,,0.292,0.025,True,
+bank,one_sided,0.3,0.082,0.7,0.0,0.8,0.2,False,,0.263,0.022,True,

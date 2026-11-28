@@ -1,0 +1,13 @@
+dataset,mechanism,contrast,mean,ci_low,ci_high,p,seeds,seeds_positive
+bank,one_sided,AP loss of HGB minus AP loss of LR,0.01233,-0.01175,0.0364,0.22828,5,4
+bank,one_sided,AP loss of RF minus AP loss of LR,0.0109,-0.00326,0.02505,0.09943,5,5
+bank,one_sided,AP loss of HGB minus AP loss of RF,0.00143,-0.02676,0.02962,0.89481,5,3
+bank,symmetric,AP loss of HGB minus AP loss of LR,0.06527,0.03714,0.0934,0.00299,5,5
+bank,symmetric,AP loss of RF minus AP loss of LR,0.0666,0.04541,0.08779,0.00095,5,5
+bank,symmetric,AP loss of HGB minus AP loss of RF,-0.00133,-0.03282,0.03016,0.91239,5,2
+uci,one_sided,AP loss of HGB minus AP loss of LR,-0.00515,-0.03187,0.02157,0.62109,5,1
+uci,one_sided,AP loss of RF minus AP loss of LR,-0.0324,-0.04987,-0.01494,0.00674,5,0
+uci,one_sided,AP loss of HGB minus AP loss of RF,0.02725,0.00735,0.04716,0.01907,5,5
+uci,symmetric,AP loss of HGB minus AP loss of LR,0.11307,0.09256,0.13358,0.00011,5,5
+uci,symmetric,AP loss of RF minus AP loss of LR,0.02878,-0.01709,0.07465,0.15648,5,4
+uci,symmetric,AP loss of HGB minus AP loss of RF,0.08429,0.03505,0.13353,0.00895,5,5

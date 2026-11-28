@@ -1,0 +1,13 @@
+dataset,strategy,f1,f1_valthr,brier
+bank,Standard,0.2635,0.448,0.097
+bank,ClassWeight,0.4004,0.4434,0.1827
+bank,Conf80,0.2681,0.447,0.0989
+bank,CLFilter,0.3397,0.4509,0.0905
+bank,PACF,0.3749,0.4498,0.0995
+bank,PACW,0.4257,0.4534,0.0997
+uci,Standard,0.5067,0.6288,0.0942
+uci,ClassWeight,0.6069,0.6357,0.137
+uci,Conf80,0.5226,0.6301,0.0941
+uci,CLFilter,0.5845,0.6371,0.0855
+uci,PACF,0.6125,0.6431,0.093
+uci,PACW,0.6342,0.643,0.091

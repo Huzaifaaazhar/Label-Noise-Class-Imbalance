@@ -1,0 +1,9 @@
+dataset,mechanism,rate,2%,5%,20%
+bank,one_sided,0.1,0.9848,0.9937,0.9952
+bank,one_sided,0.3,0.9666,0.9756,0.9686
+bank,symmetric,0.1,0.8268,0.9164,0.9728
+bank,symmetric,0.3,0.5607,0.716,0.8702
+uci,one_sided,0.1,0.9807,0.9891,0.984
+uci,one_sided,0.3,0.9421,0.9642,0.9376
+uci,symmetric,0.1,0.8352,0.9398,0.9755
+uci,symmetric,0.3,0.5119,0.7572,0.8444

@@ -1,0 +1,3 @@
+dataset,records,predictors,numeric,categorical,removed,positives,positive share,missing values,duplicate records,SHA-256
+Online Shoppers,12330,17,10,7,none,1908,0.1547,0,125,2972e6184d3ad7beaaa831d9fc2b059dc3ee29df69d1ec593c466a5cd8485d14
+Bank Marketing,45211,15,6,9,duration,5289,0.117,0,0,e0bf5f5de5b846e2f18e9d90606637267d46dfa260e0f17bb12e605db5efbeb4
